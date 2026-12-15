@@ -30,7 +30,6 @@ I turn messy operational problems into clear requirements, working software and 
 |---|---|---|
 | [NexoraTech](https://github.com/naserwp/NexoraTech) | Hub for my own product ideas and AI automation experiments, with a design system and automated briefings | Next.js, TypeScript, Supabase |
 | [Crew booking demo](https://github.com/naserwp/crew-booking-demo) | Database for a two-technician crew booking flow: replacements, buyer approval, cutoffs and per-visitor sandboxes | PostgreSQL, Supabase, row-level security |
-| [Virtual Office Documents](https://github.com/naserwp/test-admin-deshboard) | Role-based document portal: admins upload PDFs and assign them to users, with secure view and download | Next.js, Prisma, PostgreSQL, NextAuth |
 | [Chargeback app](https://github.com/naserwp/cb-app) | Turns chargeback details into a dispute document, with reason-code guidance and PDF download | React, html2pdf.js |
 | [Moon Jewelry](https://github.com/naserwp/moon-jewelry) | E-commerce storefront with its own Express API ([server](https://github.com/naserwp/jewelry-shop-server)) | React, Vite, Tailwind, Firebase, Express |
 
